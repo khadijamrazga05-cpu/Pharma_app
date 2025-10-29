@@ -1,0 +1,172 @@
+h1{
+  text-align: center;
+  text-align:fixed;
+}
+
+/* 🌤️ Arrière-plan plus clair pour la page d'accueil */
+body.home {
+  background-image: linear-gradient(rgba(255, 255, 255, 0.7), rgba(200, 230, 230, 0.7)),
+    url("images/image-bk.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* 🎯 Barre de recherche centrée */
+.search-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 30px;
+  gap: 10px;
+}
+
+.search-container form {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+
+/* 🔍 Champ de recherche */
+.search-container input[type="text"] {
+  width: 350px;
+  padding: 10px;
+  border-radius: 8px;
+  border: 2px solid rgba(0, 204, 177, 0.8);
+  font-size: 15px;
+  outline: none;
+  transition: 0.3s;
+}
+
+.search-container input[type="text"]:focus {
+  border-color: rgba(0, 204, 177, 1);
+  box-shadow: 0 0 8px rgba(0, 204, 177, 0.6);
+}
+
+
+/* 🔘 Boutons Rechercher et Réinitialiser */
+.search-container button {
+  padding: 10px 15px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.3s ease;
+}
+
+.search-btn {
+  background-color: rgba(0, 204, 177, 0.9);
+  color: white;
+}
+
+.search-btn:hover {
+  background-color: rgba(0, 180, 155, 1);
+}
+
+.reset-btn {
+  background-color:  rgba(0, 180, 155, 1);
+  color: white;
+}
+
+.reset-btn:hover {
+  background-color:  rgba(0, 204, 177, 0.9);
+}
+
+/* 🧾 Tableau stylé */
+table {
+  width: 90%;
+  margin: 40px auto;
+  border-collapse: collapse;
+  border-radius: 10px;
+  overflow: hidden;
+  background-color: rgba(255, 255, 255, 0.85);
+  color: #333;
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.15);
+}
+
+/* 🟢 En-têtes de colonnes */
+th {
+  background-color: rgba(0, 204, 177, 0.8);
+  color: white;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  padding: 12px;
+}
+
+/* 🔹 Cellules */
+td {
+  padding: 10px;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+}
+
+tr:hover {
+  background-color: rgba(0, 204, 177, 0.1);
+  transition: 0.2s;
+}
+
+/* 💊 Boutons d’action */
+a.btn {
+  background-color: rgba(0, 122, 204, 0.9);
+  padding: 8px 14px;
+  border-radius: 6px;
+  text-decoration: none;
+  color: white;
+  font-weight: 600;
+}
+
+a.btn:hover {
+  background-color: rgba(0, 90, 170, 1);
+}
+
+/* 🧩 Boutons modifier/supprimer */
+.edit {
+  color: #10b981;
+  font-size: 18px;
+}
+
+.delete {
+  color: #ef4444;
+  font-size: 18px;
+}
+table {
+  border-collapse: separate; /* <-- pour séparer les colonnes */
+  border-spacing: 0; /* espace entre cellules */
+  width: 90%;
+  margin: 30px auto;
+  background-color: rgba(255, 255, 255, 0.9);
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+}
+
+/* 🔹 En-tête */
+th {
+  background-color: rgba(0, 204, 177, 0.8);
+  color: white;
+  font-weight: bold;
+  padding: 14px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+/* 🔹 Cellules */
+td {
+  background-color: white;
+  padding: 12px;
+  text-align: center;
+  border-right: 1px solid rgba(0, 204, 177, 0.3);
+  border-bottom: 1px solid rgba(0, 204, 177, 0.3);
+}
+
+/* 🔹 Supprimer bordure droite sur la dernière colonne */
+td:last-child, th:last-child {
+  border-right: none;
+}
+
+/* 🔹 Ligne survolée */
+tr:hover td {
+  background-color: rgba(0, 204, 177, 0.1);
+  transition: 0.3s;
+}
